@@ -1,7 +1,7 @@
 
 # Clarissa Montes's Portfolio
 
-This is my Home Page! My name is Clarissa Montes and I am a student at Cal State Fullerton. I plan to graduate in 2027. 
+This is my Home Page! My name is Clarissa Montes and I am a student at Cal State Fullerton. My minor is in Computer Science and I plan to graduate in 2027. 
 
 ## Favorite CPSC 120L Labs
 
